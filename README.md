@@ -91,6 +91,17 @@
 ![Kalpit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kalpitvora11&show_icons=true&theme=dark)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora11&layout=compact&theme=dark)
 
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kalpitvora11&show_icons=true&theme=dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora11&layout=compact&theme=dark" />
+</p>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kalpitvora11&theme=dark)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora11&layout=compact&theme=dark&hide=html,css" />
+
+
 
 
 ⭐ *Feel free to explore my repositories and connect with me!*
