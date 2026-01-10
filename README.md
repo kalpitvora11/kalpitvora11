@@ -1,5 +1,5 @@
 # Hi there, I'm Kalpit 👋  
-
+![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Machine+Learning+Enthusiast;GenAI+Developer;Hi+there,+I'm+Kalpit)
 🎓 **B.Tech Computer Engineering Student @ SAKEC**  
 💻 **GenAI & Machine Learning Enthusiast**  
 🚀 **Aspiring ML Engineer | Open to Internships**
@@ -89,7 +89,7 @@
 ---
 ![Kalpit's GitHub stats](https://github-readme-stats.vercel.app/api?username=kalpitvora&show_icons=true&theme=dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora&layout=compact&theme=dark)
-![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Machine+Learning+Enthusiast;GenAI+Developer;Open+to+Internships)
+
 
 ⭐ *Feel free to explore my repositories and connect with me!*
 
