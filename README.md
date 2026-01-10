@@ -1,5 +1,6 @@
 # Hi there, I'm Kalpit 👋  
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Machine+Learning+Enthusiast;GenAI+Developer;Hi+there,+I'm+Kalpit)
+
 🎓 **B.Tech Computer Engineering Student @ SAKEC**  
 💻 **GenAI & Machine Learning Enthusiast**  
 🚀 **Aspiring ML Engineer | Open to Internships**
