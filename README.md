@@ -1,5 +1,5 @@
 # Hi there, I'm Kalpit 👋  
-![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Machine+Learning+Enthusiast;GenAI+Developer;)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+&+Machine+Learning+Enthusiast;GenAI+Developer;)
 
 
 🎓 **B.Tech Computer Engineering Student @ SAKEC**  
