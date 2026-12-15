@@ -142,32 +142,16 @@ Kalpit().say_hi()
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kalpitvora11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora11&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kalpitvora11&theme=tokyonight&hide_border=true" alt="streak"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=kalpitvora11&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies"/>
-
-</div>
-
-<!-- Replace "kalpitvora11" in the stats URLs above with your exact GitHub username if it differs. -->
-
----
-
 ## 🗺️ Roadmap
 
 ```diff
 + Done      Python, Java, C/C++, SQL, DSA fundamentals
 + Done      Jarvis voice assistant (ChatGPT API + speech + GUI)
 + Done      Cloud, web development and ML boot camps
++ Done      Internship in AI / ML / GenAI
 ! Now       Generative AI apps, ML projects, data analysis
 - Next      Deploying ML/GenAI projects with DevOps and cloud
-- Next      Internship in AI / ML / GenAI
+
 ```
 
 ## 🤝 Open To
@@ -190,14 +174,6 @@ Kalpit().say_hi()
 
 ---
 
-## 🎯 Currently
-
-- 🔭 Building projects in **Generative AI and automation**
-- 🌱 Sharpening **DSA, ML and cloud/DevOps** skills
-- 💬 Ask me about **Python, ML, GenAI, voice assistants**
-- ⚡ Fun fact: I like teaching computers to listen
-
----
 
 ## 📫 Let's Connect
 
