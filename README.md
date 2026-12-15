@@ -1,5 +1,5 @@
 # Hi there, I'm Kalpit 👋  
-![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Machine+Learning+Enthusiast;GenAI+Developer;Open+to+Internships)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Machine+Learning+Enthusiast;GenAI+Developer;)
 
 
 🎓 **B.Tech Computer Engineering Student @ SAKEC**  
@@ -16,18 +16,6 @@
 - ☁️ Knowledgeable in **Cloud Computing, DevOps, and Cybersecurity**
 - 🧪 Interested in **Machine Learning, Data Analysis, and Automation**
 - 🤝 Open to **internships and real-world project opportunities**
-
----
-
-## 💼 Work Experience
-
-### **Java Developer Intern**
-**SQUAD Infotech Private Limited**  
-🗓️ *June 2023 – July 2023*
-
-- Optimized backend Java code for a web application
-- Improved database query execution time by **15%**
-- Used **MongoDB aggregation pipelines** for performance optimization
 
 ---
 
