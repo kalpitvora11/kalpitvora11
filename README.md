@@ -3,13 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=240&section=header&text=Kalpit%20Vora&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Automation&descSize=20&descAlignY=60" width="100%" alt="banner"/>
 
-<a href="https://github.com/kalpitvora">
+<a href="https://github.com/kalpitvora11">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=24C6DC&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Kalpit;GenAI+%26+Machine+Learning+Enthusiast;I+build+voice-controlled+AI+assistants;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=kalpitvora&label=Profile%20Views&color=24c6dc&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=kalpitvora11&label=Profile%20Views&color=24c6dc&style=for-the-badge)
 ![Open To Work](https://img.shields.io/badge/Open%20to-Internships-brightgreen?style=for-the-badge&logo=handshake&logoColor=white)
 ![Location](https://img.shields.io/badge/Mumbai-India-orange?style=for-the-badge&logo=googlemaps&logoColor=white)
 
@@ -111,15 +111,21 @@ Kalpit().say_hi()
 
 ## 🧩 More Projects
 
-> 🚧 More builds are on the way. Pinned repositories below show my latest work.
-
 <div align="center">
 
-<!-- Replace "kalpitvora" and "repo-1/2" with your real repo names -->
-<a href="https://github.com/kalpitvora/repo-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora&repo=repo-1&theme=tokyonight&hide_border=true" alt="pin 1"/></a>
-<a href="https://github.com/kalpitvora/repo-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora&repo=repo-2&theme=tokyonight&hide_border=true" alt="pin 2"/></a>
+<a href="https://github.com/kalpitvora11/Mapping-NASA-EONET-Data-Against-Critical-Infrastructure"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora11&repo=Mapping-NASA-EONET-Data-Against-Critical-Infrastructure&theme=tokyonight&hide_border=true" alt="NASA EONET"/></a>
+<a href="https://github.com/kalpitvora11/AI-Meeting-Notes-Generator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora11&repo=AI-Meeting-Notes-Generator&theme=tokyonight&hide_border=true" alt="Meeting notes"/></a>
+<a href="https://github.com/kalpitvora11/Avon-Arts-Fashion-Ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora11&repo=Avon-Arts-Fashion-Ecommerce&theme=tokyonight&hide_border=true" alt="Avon Arts"/></a>
+<a href="https://github.com/kalpitvora11/Blue-Duck-Clothing-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kalpitvora11&repo=Blue-Duck-Clothing-website&theme=tokyonight&hide_border=true" alt="Blue Duck"/></a>
 
 </div>
+
+| 🚀 Project | 💡 What it does | 🛠️ Built with |
+|---|---|---|
+| 🌍 **[Mapping NASA EONET Data Against Critical Infrastructure](https://github.com/kalpitvora11/Mapping-NASA-EONET-Data-Against-Critical-Infrastructure)** | Maps natural-hazard data against critical infrastructure. The backend projects coordinates to local UTM meters, measures the distance from each asset to hazard polygons and assigns a risk tier. | Python, FastAPI, GeoPandas, USGS / Open-Meteo / GDACS connectors, Next.js, MapLibre GL, TanStack Query, GSAP |
+| 🤖 **[AI Meeting Notes Generator](https://github.com/kalpitvora11/AI-Meeting-Notes-Generator)** | Turns long meetings and lectures (speech or text) into short, structured notes using AI summarization. | Python, Flask, NLP, HTML, CSS, JavaScript |
+| 🛍️ **[Avon Arts Fashion E-commerce](https://github.com/kalpitvora11/Avon-Arts-Fashion-Ecommerce)** | Modern e-commerce storefront for a boys' and young men's jeans and apparel brand. | React 19, TypeScript, Vite, Tailwind CSS, Motion, Firebase, Gemini API |
+| 🦆 **[Blue Duck Clothing Website](https://github.com/kalpitvora11/Blue-Duck-Clothing-website)** | Responsive, mobile-friendly clothing store website with product sections and clean navigation. | HTML5, CSS3, JavaScript |
 
 ---
 
@@ -140,16 +146,16 @@ Kalpit().say_hi()
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kalpitvora&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kalpitvora11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpitvora11&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kalpitvora&theme=tokyonight&hide_border=true" alt="streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kalpitvora11&theme=tokyonight&hide_border=true" alt="streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=kalpitvora&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=kalpitvora11&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies"/>
 
 </div>
 
-<!-- Replace "kalpitvora" in the stats URLs above with your exact GitHub username if it differs. -->
+<!-- Replace "kalpitvora11" in the stats URLs above with your exact GitHub username if it differs. -->
 
 ---
 
@@ -176,7 +182,7 @@ Kalpit().say_hi()
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kalpitvora/kalpitvora/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
+<img src="https://raw.githubusercontent.com/kalpitvora11/kalpitvora11/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
 
 </div>
 
